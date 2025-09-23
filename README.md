@@ -1,7 +1,7 @@
 ## Introduction
 Collection of group and individual projects I worked on in high school as part of my curriculum.
 
-## [Mars Egg Drop Lander]
+## [Mars Egg Drop Lander](www.github.com/emersonbeehler/highschool-projects/mars-egg-drop-lander/README.md)
 Worked with a small group of two other students to design and build an egg drop capsule to protect two eggs in order to simulate a Mars landing.
 
 ## [Paper Airplane Investigation]

@@ -13,4 +13,4 @@ Launch Stand:
 
 
 ## Final Report
-The full report can be accessed [here](), including all of my research, a more detailed methodology, results, and calculations.
+The full report can be accessed [here](https://github.com/emersonbeehler/highschool-projects/blob/main/paper-airplane-investigation/final-report), including all of my research, a more detailed methodology, results, and calculations.

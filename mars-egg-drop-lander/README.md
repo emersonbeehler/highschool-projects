@@ -21,3 +21,5 @@ Lander with parachute attached:
 
 ## Testing
 To test our lander we dropped it off the second story balcony, recording with our phone. We later analyzed these videos to calculate the acceleration, forces, and impulse of the lander midair and upon impact.
+
+[Testing Video](https://youtube.com/shorts/AljQHNxLIJQ?feature=share)

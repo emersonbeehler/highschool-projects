@@ -7,4 +7,4 @@ I chose this project because at the time my physics class hadn't covered electro
 I used a halogen bulb with a focusing lens to redirect the diverging light from the light bulb into parallel rays of light. I also used a slit filter and color filters to create discrete monochromatic rays of light with various wavelengths. I then measured the angles between the light source, the prism, and the resultant ray to calculate the index of refraction using a derivation of Snell's Law.
 
 ## Final Result
-The final research paper can be viewed [here](). Download the raw .docx file to read in its entirety.
+The final research paper can be viewed [here](https://github.com/emersonbeehler/highschool-projects/blob/main/light-refraction-investigation/Extended%20Essay%20-%20Emerson%20Beehler.docx). Download the raw .docx file to read in its entirety.

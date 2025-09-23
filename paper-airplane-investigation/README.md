@@ -12,4 +12,4 @@ Launch Stand:
 
 
 ## Final Report
-The full report can be accessed [here](https://github.com/emersonbeehler/highschool-projects/blob/main/paper-airplane-investigation/final-report), including all of my research, a more detailed methodology, results, and calculations. Download the raw file (word document) to read.
+The full report can be accessed [here](https://github.com/emersonbeehler/highschool-projects/blob/main/paper-airplane-investigation/Physics%20IA%20-%20Emerson%20Beehler.docx), including all of my research, a more detailed methodology, results, and calculations. Download the raw file (word document) to read.
